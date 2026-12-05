@@ -1,16 +1,16 @@
-## Hi there 👋
+# Abdullah Maqsood
 
-<!--
-**abdullahmaqsood12/abdullahmaqsood12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey, I'm Abdullah, a BSCS student at FAST-NUCES.
 
-Here are some ideas to get you started:
+I'm interested in exploring different areas of computer science, especially Artificial Intelligence, Machine Learning, Cybersecurity and Data Science. I find these fields interesting and want to learn more about how they work and where they can be applied.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+- Artificial Intelligence
+- Machine Learning
+- Cybersecurity
+- Data Science
+
+### Currently Learning
+- C++
+
+Most of my work here will be related to my university coursework, programming practice and projects as I progress through my degree.
